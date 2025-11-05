@@ -69,13 +69,13 @@ urlpatterns.append(path('custom/', CustomView.as_view(), name="custom"))
 ---
 
 1. **Nombre de messages envoyés par un utilisateur par jour**   
-    On aimerait avoir des statisitques sur le nombre de messages envoyés par un utilisateur par jour.
+    On aimerait avoir des statistiques sur le nombre de messages envoyés par un utilisateur par jour.
 
 2. **Recherche textuelle dans les messages**  
     On aimerait pouvoir faire de la recherche textuelle sur les messages. Implémenter une version très basique.
 
 3. **Suggestion d’amis**  
-    On veut pouoir trouver les amis d'amis d'un utilisateur.
+    On veut pouvoir trouver les amis d'amis d'un utilisateur.
 
 4. **Chemin entre deux utilisateurs**  
    Existe-t-il ? Quelle est la longueur minimale ?
