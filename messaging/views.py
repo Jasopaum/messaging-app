@@ -50,4 +50,4 @@ class ConversationViewSet(viewsets.ModelViewSet):
                 serializer = serializers.ConversationSerializer(conversations, many=True)
                 return Response(serializer.data)
 
-            return Response(status=status.HTTP_404_NOT_FOUND)
+        return Response(status=status.HTTP_404_NOT_FOUND)
